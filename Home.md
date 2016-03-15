@@ -52,7 +52,7 @@
   * Passage
     * Set[Unit]
 
-h3. Spatial Relation
+### Spatial Relation
 
 * **Locations** organized by a tree structure
   * Nodes: **Location**

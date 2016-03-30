@@ -27,7 +27,9 @@ This aritecture is developed to support spatial reasoning, device and object tra
 
 **Zone**
 * is a Location
+* a zone can not directly contain any units.
 * Has at least one child location
+* a zone can not be a leaf.
 * Description: A set of locations logically associate to on zone.
 * Example: home[garden, house], house[all rooms], ground floor[...], first floor[...], ...
 

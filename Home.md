@@ -1,4 +1,15 @@
-# BCO Registry Wiki
+## BCO Registry Wiki
+[![Build Status](https://travis-ci.org/openbase/bco.registry.svg?branch=master)](https://travis-ci.org/openbase/bco.registry?branch=master)
+[![Build Status](https://travis-ci.org/openbase/bco.registry.svg?branch=latest-stable)](https://travis-ci.org/openbase/bco.registry?branch=latest-stable)
+
+### Maven Artifact
+```xml
+<dependency>
+    <groupId>org.openbase.bco</groupId>
+    <artifactId>registry</artifactId>
+    <version>[1.1,1.2-SNAPSHOT)</version>
+</dependency>
+```
 
 ## Location Architecture
 

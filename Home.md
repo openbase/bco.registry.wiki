@@ -7,7 +7,7 @@
 <dependency>
     <groupId>org.openbase.bco</groupId>
     <artifactId>registry</artifactId>
-    <version>[1.4,1.5-SNAPSHOT)</version>
+    <version>[1.4,1.5-alpha)</version>
 </dependency>
 ```
 

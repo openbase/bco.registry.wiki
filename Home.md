@@ -11,6 +11,8 @@
 </dependency>
 ```
 
+The following is kind of outdated!
+
 ## Location Architecture
 
 This aritecture is developed to support spatial reasoning, device and object transformations and hierarchical controlling of services and units within a Smart Environment.
